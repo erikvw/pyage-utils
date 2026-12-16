@@ -14,7 +14,7 @@ The `age` [README.md](https://github.com/FiloSottile/age/blob/main/README.md) pl
 uv add pyage-utils
 ```
 
-Requires Python 3.14+.
+Requires Python 3.12+.
 
 ## Usage
 
