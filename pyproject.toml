@@ -1,6 +1,6 @@
 [project]
 name = "pyage-utils"
-version = "0.1.0"
+version = "0.2.0"
 description = "Python helpers to encrypt and decrypt files with the age CLI"
 readme = "README.md"
 authors = [
